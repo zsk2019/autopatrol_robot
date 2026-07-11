@@ -1,0 +1,11 @@
+patrol_node:
+  ros__parameters:
+    frame_id: map
+    robot_frame: base_footprint
+    initial_point: "0.0,0.0,0.0"
+    image_topic: "/camera/depth/image_raw"
+    image_save_dir: "~/autopatrol_images"
+    target_points:
+      - "1.0,2.0,0.0"
+      - "1.0,-1.0,1.57"
+      - "0.0,1.0,3.14"
